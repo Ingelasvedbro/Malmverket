@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" defer href="style.css">
+    <script src="menu.js" defer></script>
+
+    <!-- Font Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Racing+Sans+One&display=swap" rel="stylesheet">
+
+
+    <!-- Font Lora -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+
+    <!-- Cinzel -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+ <header class="site-header">
+  <section class="site-header__inner">
+
+    <!-- MENY TILL VÄNSTER -->
+    <nav class="site-nav-left">
+      <ul class="menu">
+        <li class="menu__item menu__item--current">
+          <a href="logotype.html" class="menu__link">Logotype</a>
+        </li>
+        <li class="menu__item">
+          <a href="grafisk-profil.html" class="menu__link">Grafisk profil</a>
+        </li>
+        <li class="menu__item">
+          <a href="hemsida.html" class="menu__link">Hemsida</a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- LOGO I MITTEN -->
+    <a href="index.html" class="site-logo-box">
+      <img class="site-logo" src="Assets/Logotype/logotype-malmverket.svg" alt="Företagslogotyp">
+    </a>
+
+  <!-- MENY TILL HÖGER -->
+    <nav class="site-nav-right">
+      <ul class="menu">
+        <li class="menu__item">
+          <a href="portfolio.html" class="menu__link">Portfolio</a>
+        </li>
+        <li class="menu__item">
+          <a href="om-oss.html" class="menu__link">Om oss</a>
+        </li>
+        <li class="menu__item">
+          <a href="kontakt.html" class="menu__link">Kontakt</a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- CTA-KNAPP OCH HAMBURGER TILL HÖGER -->
+    <div class="header-right">
+      <button id="hamburger-btn-centered" class="hamburger" aria-label="Meny">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+  </section>
+</header> 
+
+<section class="ingress-kontakt">
+    <div class="inner-ingress-l">
+        <div class="page-heading-box">
+        <h2 class="page-heading">Kon-takt</h2>
+        </div>
+        <div class="ingress-textbox">
+            <h4 class="ingress-heading">Tveka inte att ringa eller mejla oss</h4>
+            <p class="ingress-text">Behöver du hjälp med något eller vill bolla idéer? Hör av dig!</p>
+         
+        </div>
+    </div>
+</section>
+
+<div class="contact-flexbox">  
+
+
+<section class="contact-section">
+  <form class="contact-form">
+
+    <h2 class="contact-heading">Kontakta oss</h2>
+
+    <div class="form-group">
+      <label for="name">Namn</label>
+      <input type="text" id="name" name="name" required>
+    </div>
+
+    <div class="form-group">
+      <label for="email">Mejladress</label>
+      <input type="email" id="email" name="email" required>
+    </div>
+
+    <div class="form-group">
+      <label for="phone">Mobilnummer</label>
+      <input type="tel" id="phone" name="phone">
+    </div>
+
+    <div class="form-group">
+      <label for="message">Meddelande</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+    </div>
+
+    <button type="submit" class="contact-btn">Skicka</button>
+
+  </form>
+</section>
+
+
+<section class="grid-container-2">
+
+  <div class="grid-item item-contact-1"></div>
+  <div class="grid-item item-contact-2"></div>
+  <div class="grid-item item-contact-3"></div>
+  <div class="grid-item item-contact-4"></div>
+  <div class="grid-item item-contact-5"></div>
+  <div class="grid-item item-contact-6"></div>
+  <div class="grid-item item-contact-7"></div>
+  <div class="grid-item item-contact-8"></div>
+  <div class="grid-item item-contact-9"></div>
+  <div class="grid-item item-contact-10"></div>
+  <div class="grid-item item-contact-11"></div>
+  <div class="grid-item item-contact-12"></div>
+</section>
+
+</div>
+
+
+    
+</body>
+</html>

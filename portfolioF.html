@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" defer href="style.css">
+    <script src="menu.js" defer></script>
+
+    <!-- Font Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Racing+Sans+One&display=swap" rel="stylesheet">
+
+
+    <!-- Font Lora -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+
+    <!-- Cinzel -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+ <header class="site-header">
+  <section class="site-header__inner">
+
+    <!-- MENY TILL VÄNSTER -->
+    <nav class="site-nav-left">
+      <ul class="menu">
+        <li class="menu__item menu__item--current">
+          <a href="logotype.html" class="menu__link">Logotype</a>
+        </li>
+        <li class="menu__item">
+          <a href="grafisk-profil.html" class="menu__link">Grafisk profil</a>
+        </li>
+        <li class="menu__item">
+          <a href="hemsida.html" class="menu__link">Hemsida</a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- LOGO I MITTEN -->
+    <a href="index.html" class="site-logo-box">
+      <img class="site-logo" src="Assets/Logotype/logotype-malmverket.svg" alt="Företagslogotyp">
+    </a>
+
+  <!-- MENY TILL HÖGER -->
+    <nav class="site-nav-right">
+      <ul class="menu">
+        <li class="menu__item">
+          <a href="portfolio.html" class="menu__link">Portfolio</a>
+        </li>
+        <li class="menu__item">
+          <a href="om-oss.html" class="menu__link">Om oss</a>
+        </li>
+        <li class="menu__item">
+          <a href="kontakt.html" class="menu__link">Kontakt</a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- CTA-KNAPP OCH HAMBURGER TILL HÖGER -->
+    <div class="header-right">
+      <button id="hamburger-btn-centered" class="hamburger" aria-label="Meny">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+  </section>
+</header> 
+
+<section class="ingress-portfolio">
+    <div class="inner-ingress-l">
+        <div class="page-heading-box">
+        <h2 class="page-heading">Port-folio</h2>
+        </div>
+        <div class="ingress-textbox">
+            <h4 class="ingress-heading">Här hittar du case vi gjort tidigare</h4>
+            <p class="ingress-text">Här visar vi exempel på hemsidor vi har byggt och logotyper som vi ritat. Alla projekt är skapade med fokus på kvalitet, design och användarvänlighet. Oavsett storlek på uppdrag strävar vi alltid efter bästa möjliga resultat.</p>
+         
+        </div>
+    </div>
+</section>
+
+<section class="portfolio">
+
+<div class="headingbox-how-to headingbox-portfolio"> 
+   <h2 class="heading-how-to heading-portfolio">Hemsidor</h2>
+</div>   
+
+<div class="flexbox-portfolio portfolio-hemsidor">
+
+  <div class="portfolio-card portfolio-card-big">
+    <figure class="portfolio-imagebox">
+      <img class="portfolio-img" src="Assets/Images/chokladskolan-phone.jpg" alt="Nora Chokladskolas hemsida">
+    </figure>
+     <div class="portfolio-textbox">
+        <a class="portfolio-card-link" href="https://www.chokladskolan.com/">www.chokladskolan.com</a>
+        <p class="portfolio-card-text">Chokladskolans gamla hemsida var 17 år gammal och behövde verkligen en uppfräschning. Hemsidan är byggd i HTML, CSS och Javascript och tog en vecka att göra.</p>
+      </div>
+  </div>  
+  <div class="portfolio-card portfolio-card-big">
+    <figure class="portfolio-imagebox">
+      <img class="portfolio-img" src="Assets/Images/chance2-screen.png" alt="Chance2Storages hemsida">
+    </figure>
+       <div class="portfolio-textbox">
+          <a class="portfolio-card-link" href="https://chance2storage.se/">www.chance2storage.se</a>
+          <p class="portfolio-card-text">Chance2 anlitade oss för att göra en hemsida till deras förvaringsverksamhet. </p>
+        </div>
+      </div>  
+</div>
+
+<div class="citat-box">
+  <div class="citat citat-1">
+    <p class="citat-text">“Vi är otroligt nöjda med både hemsidor och logotyper. Proffsigt genomfört”.</p>
+    <p class="citat-writer">Mathias Nilsson, Chance2</p>
+  </div>
+  <div class="citat citat-2">
+    <p class="citat-text">“Snabb leverans och trevligt bemötande”. </p>
+    <p class="citat-writer">Anna Petersson, Örebros bilpool</p>
+  </div>
+  <div class="citat citat-3">
+    <p class="citat-text">“Ingela fick oss att känna oss delaktiga i hela processen. Rekommenderas varmt”!</p>
+    <p class="citat-writer">Ing-Marie Fredenborg, Vita Bergets spa</p>
+  </div>
+</div>
+
+<div class="headingbox-how-to headingbox-portfolio"> 
+   <h2 class="heading-how-to heading-portfolio">Logotyper</h2>
+</div>   
+
+<div class="flexbox-portfolio portfolio-logotyper">
+
+  <div class="portfolio-card portfolio-card-medium">
+    <figure class="portfolio-imagebox portfolio-imagebox-ros">
+      <img class="portfolio-img portfolio-img-ros" src="Assets/Images/Skärmavbild 2026-04-08 kl. 16.45.49.png" alt="">
+    </figure>
+      <div class="portfolio-textbox">
+        <h4 class="portfolio-card-heading">Rospiggarna Speedway</h4>
+        <p class="portfolio-card-text">Under utbildningen i grafisk design fick vi uppgift att ta fram en ny logotype till en Speedwayklubb</p>
+      </div>
+  </div>  
+  <div class="portfolio-card portfolio-card-medium">
+    <figure class="portfolio-imagebox">
+      <img class="portfolio-img" src="Assets/Images/mockup-chance2-brevpapper.png" alt="">
+    </figure>
+       <div class="portfolio-textbox">
+          <h4 class="portfolio-card-heading">Chance2</h4>
+          <p class="portfolio-card-text">Kunderna till Chance2 sitter häktade eller i fängelse. Företaget har tre verksamheter som fått en gemensam logotype, men med olika färgkombinationer. Inspirationen till loggan kommer från filmen “Nyckeln till frihet”.</p>
+        </div>
+      </div>  
+  <div class="portfolio-card portfolio-card-medium">
+    <figure class="portfolio-imagebox">
+      <img class="portfolio-img" src="Assets/Images/mockup-exo.png" alt="">
+    </figure>
+     <div class="portfolio-textbox">
+        <h4 class="portfolio-card-heading">Restaurang EXO</h4>
+        <p class="portfolio-card-text">När jag ritade logotypen till EXO utgick jag från tornets höjd och arkitektur. Jag formade först överdelen av logotypen som en kniv och en gaffel och lade därefter till ett horisontellt streck för att efterlikna ett vinglas.</p>
+      </div>
+    </div>  
+
+</div>
+
+</section>
+
+
+    
+</body>
+</html>

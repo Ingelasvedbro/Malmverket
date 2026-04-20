@@ -1,0 +1,2746 @@
+:root {
+    --main-color-1: #E29A76;
+    --main-color-2: #475A3B;
+    --main-color-3: #4F2109 ;
+    --main-color-beige: #F7F5ED;
+    --main-color-beigedark: #EEE7D0;
+
+    --header-height: 120px;
+}
+
+body, head, h1, h2, h3, h4, h5, p, figure {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+p {
+  line-height: 1.4;
+}
+
+/* ==========================
+   GLOBAL / RESET
+========================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Lora', sans-serif; /* fyll i typsnitt för brödtext */
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ==========================
+   HEADER CENTERED
+========================== */
+.site-header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  display: block;
+  height: var(--header-height);
+  background-color: #fff ; 
+  z-index: 1000;
+}
+
+.site-header__inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: 3rem 2rem 0 2rem;
+  max-width: 1200px;
+  margin: 0 auto; 
+}
+
+.site-header-start {
+  background-color: rgba(255, 255, 255, 0.85);;
+}
+
+
+/* ==========================
+   MENY VÄNSTER/ HÖGER
+========================== */
+.menu {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 3rem;
+  width: 100%;
+}
+
+.menu__link {
+  font-family: 'Montserrat', sans-serif; /* fyll i typsnitt för menyn */
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--main-color-3); /* fyll i färg */
+  transition: color 0.3s;
+}
+
+.menu__link:hover {
+  font-weight: 600; /* fyll i hover-färg */
+}
+
+/* ==========================
+   LOGO
+========================== */
+.site-logo {
+  height: 60px;
+  margin: 0 auto;
+}
+
+
+
+/* ==========================
+   HAMBURGER
+========================== */
+#hamburger-btn-centered {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 33px;
+  height: 30px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+#hamburger-btn-centered span {
+  display: block;
+  height: 6px;
+  width: 100%;
+  background-color: var(--main-color-2); /* fyll i färg */
+  border-radius: 5px;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+#hamburger-btn-centered:hover span {
+  background-color: ; /* fyll i hover-färg */
+}
+
+/* ==========================
+   MOBILMENY
+========================== */
+.mobile-menu {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--main-color-beige); /* fyll i bakgrundsfärg */
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  z-index: 1100;
+}
+
+/* KRYSSKNAPP */
+.mobile-menu .close-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  font-size: 36px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--main-color-3); /* fyll i färg */
+  transition: color 0.3s;
+}
+
+.mobile-menu .close-btn:hover {
+  color: var(--main-color-3); /* fyll i hover-färg */
+}
+
+.mobile-menu a {
+  font-family: 'Montserrat', sans-serif; /* fyll i typsnitt för mobilmeny */
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 24px;
+  color: var(--main-color-3); /* fyll i färg */
+  transition: color 0.3s;
+}
+
+.mobile-menu a:hover {
+  font-weight: 600; 
+}
+
+/* START */
+
+.hero {
+  position: relative;
+  height: 100dvh;
+  width: 100%;
+  background-image: url(Assets/Images/hero.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at center,
+    rgba(0,0,0,0.6) 0%,
+    rgba(0,0,0,0.2) 30%,
+    transparent 70%
+  );
+}
+
+.hero-content {
+  position: absolute;
+  top: 60%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.hero-header-box {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero-header {
+  font-family: 'Montserrat';
+  font-size: 90px;
+  font-weight: 750;
+  letter-spacing: 2%;
+  padding-bottom: 2rem;
+  max-width: 700px;
+  color: var(--main-color-beigedark);
+}
+
+.promotion {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  background-color: var(--main-color-beige);
+  padding: 5rem 2rem;
+  gap: 2rem;
+
+
+  .promotion-header {
+  font-family: 'Lora', sans-serif;
+  font-weight: 400;
+  font-size: 60px;
+  color: var(--main-color-3);  
+  }
+  
+  .promotion-price {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 64px;
+  color: var(--main-color-1);
+  }
+
+  .promotion-text {
+    color: var(--main-color-3);
+  }
+
+}
+
+.promotion-buttons {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.offer-img-box-1, .offer-img-box-2, .offer-img-box-3 {
+width: 360px;
+height: 360px;
+display: flex;
+justify-content: center;
+align-items: center;  
+}
+
+.offer-photo-1 {
+width: 150%;
+height: 150%;
+object-fit: contain;
+}
+
+.offer-photo-2 {
+width: 100%;
+height: 100%;
+object-fit: contain;
+}
+
+.offer-photo-3 {
+width: 100%;
+height: 100%;
+object-fit: cover;
+}
+
+
+.offer {
+  display: flex;
+  width: 100%;
+}
+
+.offer-textbox-1 {
+  background-color: var(--main-color-2);
+  color: var(--main-color-beige);
+}
+.offer-textbox-2 {
+  background-color: var(--main-color-1);
+  color: var(--main-color-3);
+}
+.offer-textbox-3 {
+  background-color: var(--main-color-3);
+  color: var(--main-color-beige);
+}
+
+.offer-textbox {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 1.5rem;
+  padding: 2rem;
+
+  .offer-header {
+  font-family: 'Montserrat',sans-serif;
+  font-size: 28px;
+  font-weight: 400px;
+  }
+
+}
+
+.offer-color-box {
+  background-color: var(--main-color-beigedark);
+  height: 360px;
+  min-width: 360px;
+}
+
+
+.ingress {
+    margin-top: 120px;
+    background-color: var(--main-color-beige);
+    height: 720px;
+    max-width: 3000px;    
+}
+
+.ingress-om-oss, .ingress-kontakt {
+    margin-top: 120px;
+    background-color: var(--main-color-beige);
+    height: 400px;
+    max-width: 3000px;    
+}
+
+.ingress-portfolio {
+    margin-top: 120px;
+    background-color: var(--main-color-beige);
+    height: 320px;
+    max-width: 3000px;    
+}
+
+.ingress-s {
+  margin-top: 120px;
+  background-color: var(--main-color-beige);
+  height: 400px;
+  max-width: 3000px;
+  display: block;
+  /* padding: 2rem 5rem 2rem 0; */
+}
+
+.ingress-hemsida {
+    margin-top: 120px;
+    background-color: var(--main-color-beige);
+    height: 625px;
+    max-width: 3000px;
+    display: block;    
+}
+
+.inner-ingress {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    padding: 5rem 5rem 2rem 2rem;
+    gap: 20rem;
+}
+
+.inner-ingress-logotype {
+  display: flex;
+  padding: 5rem 5rem 2rem 2rem;
+  gap: 25rem;
+
+}
+
+.inner-ingress-hemsida {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    padding: 7rem 6rem 4rem 2rem;
+    gap: 14rem;
+    max-width: 1440px;
+}
+
+.inner-ingress-l, .inner-ingress-portfolio {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    padding: 5rem 5rem 0 2rem;
+    justify-content: space-between;
+
+}
+
+.ingress-textbox-logotype {
+  padding-top: 1.2rem;
+  max-width: 450px;
+  text-align: right;
+}
+
+.page-heading-box {
+    max-width: 280px;
+}
+
+.page-heading-box-big {
+    max-width: 350px;
+}
+
+.page-heading {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: bold;
+    font-size: 80px;
+    color: var(--main-color-3);
+    overflow-wrap: break-word;
+    position: relative;
+    padding-left: 2rem;
+}
+
+.page-heading::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  
+  width: 11px;              /* tjocklek */
+  height: 12rem;            /* längd */
+  background-color: var(--main-color-1); /* färg */
+}
+
+.ingress-heading {
+    font-family: 'Montserrat',sans-serif;
+    font-size: 40px;
+    color: var(--main-color-3);
+    font-weight: 450;
+    
+}
+
+.ingress-textbox, .ingress-textbox-logotype {
+    text-align: right;
+    max-width: 450px;
+    padding: 1rem 0 0 0;
+}
+
+.ingress-textbox-l {
+  text-align: right;
+  max-width: 600px;
+  padding: 1rem 0 0 0;
+}
+
+.ingress-text {
+    color: var(--main-color-3);
+    margin-top: 1rem;
+}
+
+
+/* .container {
+  display: grid;
+  grid-template-columns: 1fr [inner-start] repeat(3, 480px) [inner-end] 1fr;
+  background-color: var(--main-color-beige);
+  justify-content: center;
+} */
+
+.container {
+  display: flex;
+  justify-content: center;
+  background-color: var(--main-color-beige);
+  width: 100%;
+}
+
+.card { 
+    display: flex;
+    flex-direction: column;
+    width: 480px;
+    height: 605px;
+    padding: 5rem 2rem 2rem 2rem;
+}
+
+.card-one {
+    background-color: var(--main-color-1); 
+}
+
+.card-two {
+    background-color: var(--main-color-2);
+    position: relative;
+}
+
+ .card-two::before {
+    content: "";
+    position: absolute;
+
+    top: 1px;
+    left: -85px;
+    width: 100%;
+
+    height: 175px;
+    width: 566px;
+    transform: translateY(-100%); /* flyttar den exakt ovanför */
+
+    background: url("Assets/Images/Grafik/tak-gront.png") no-repeat center/cover;
+    z-index: 10;
+    }
+
+.card-three {
+    background-color: var(--main-color-3);
+    position: relative;
+    z-index: 10;
+
+}
+
+ .card-three::before {
+    content: "";
+    position: absolute;
+
+    top: 0;
+    left: -45px;
+
+    height: 340px;
+    width: 570px;
+    transform: translateY(-100%); /* flyttar den exakt ovanför */
+
+    background: url("Assets/Images/Grafik/tak-brunt.png") no-repeat center/cover;
+    z-index: 5;
+    }
+
+
+.card-four {
+    background-color: var(--main-color-3);
+    position: relative;
+    z-index: 10;
+
+}
+
+ .card-four::before {
+    content: "";
+    position: absolute;
+
+    top: 5px;
+    left: 250px;
+
+    height: 602px;
+    width: 165px;
+    transform: translateY(-100%); /* flyttar den exakt ovanför */
+
+    background: url("Assets/Images/Grafik/torn.png") no-repeat center/cover;
+    z-index: 5;
+    }    
+
+
+ .card-four::after {
+    content: "";
+    position: absolute;
+
+    top: 5px;
+    left: 0px;
+
+    height: 89.5px;
+    width: 481px;
+    transform: translateY(-100%); /* flyttar den exakt ovanför */
+
+    background: url("Assets/Images/Grafik/mur.png") no-repeat center/cover;
+    z-index: 6;
+    }    
+
+  /* Hemsida */
+
+  .flexbox-logotype {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+  }
+
+.card-heading {
+  font-family: 'montserrat', sans-serif;
+  text-transform: uppercase;
+  color: var(--main-color-3);
+  font-size: 42px;
+  padding-bottom: 2rem;
+} 
+
+.card-heading-beige {
+  font-family: 'montserrat', sans-serif;
+  text-transform: uppercase;
+  color: var(--main-color-beigedark);
+  font-size: 42px;
+  padding-bottom: 2rem;
+} 
+
+.card-info {
+  font-family: 'montserrat',sans-serif;
+  font-size: 28px;
+  align-self: flex-end;
+  color: var(--main-color-3);
+}
+
+.card-info-pink {
+  padding-top: 9rem;
+}
+
+.card-info-green {
+  padding-top: 7.5rem;
+}
+
+.card-info-brown {
+  padding-top: 10.5rem;
+}
+
+.card-info-beige {
+  font-family: 'montserrat',sans-serif;
+  font-size: 28px;
+  align-self: flex-end;
+  color: var(--main-color-beigedark);
+}
+
+.card-text {
+  line-height: 1.5;
+  color: var(--main-color-3);
+}
+
+.card-text-beige {
+  line-height: 1.5;
+  color: var(--main-color-beige);
+}
+
+.card-text-description {
+  padding-top: 1rem;
+  color: var(--main-color-3);
+  font-style: italic;
+}
+.card-text-description-beige {
+  padding-top: 1rem;
+  color: var(--main-color-beige);
+  font-style: italic;
+}
+
+
+/* GRAFISK PROFIL */
+
+.grid-container-1 {
+  display: grid;
+  grid-template-columns: repeat(4, 360px);
+  grid-template-rows: repeat(3, 360px);
+  justify-content: center; /* centrerar griden */
+  background-color: var(--main-color-beige);
+}
+
+.item-1 {
+  height: 360px;
+  width: 360px;
+  background-color: var(--main-color-1);
+  background-size: cover;
+  background-position: center;
+}
+.item-2 {
+  height: 360px;
+  width: 360px;
+  background-image: url("Assets/Images/Grafik/mur-kloss.png");
+  background-size: cover;
+  background-position: center;
+}
+.item-3 {
+  height: 360px;
+  width: 360px;
+  background-image: url("Assets/Images/Grafik/triangel-gron.png");
+  background-size: cover;
+  background-position: center;
+}
+.item-4 {
+  height: 360px;
+  width: 360px;
+  background-color: var(--main-color-beige);
+  background-size: cover;
+  background-position: center;
+}
+.item-5 {
+  height: 360px;
+  width: 360px;
+  background-color: var(--main-color-beigedark);
+  background-size: cover;
+  background-position: center;
+
+}
+.item-6 {
+  height: 360px;
+  width: 360px;
+  background-image: url("Assets/Images/Grafik/kavdrat-u.png");
+  background-size: cover;
+  background-position: center;
+}
+.item-7 {
+  height: 360px;
+  width: 360px;
+  background-color: var(--main-color-1);
+  background-size: cover;
+  background-position: center;
+
+}
+.item-8 {
+  height: 360px;
+  width: 360px;
+  background-image: url("Assets/Images/Grafik/kvadrat-bok.png");
+  background-size: cover;
+  background-position: center;
+}
+.item-9 {
+  height: 360px;
+  width: 360px;
+  background-image: url("Assets/Images/Grafik/kvadrat-broar.png");
+  background-size: cover;
+  background-position: center;
+}
+.item-10 {
+  height: 360px;
+  width: 360px;
+  background-image: url("Assets/Images/Grafik/kvadrat-cirkel.png");
+  background-size: cover;
+  background-position: center;
+}
+.item-11 {
+  height: 360px;
+  width: 360px;
+  background-image: url("Assets/Images/Grafik/kloss-a.png");
+  background-size: cover;
+  background-position: center;
+}
+.item-12 {
+  height: 360px;
+  width: 360px;
+  background-image: url("Assets/Images/Grafik/kloss-trumma.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.flexbox-how-to {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 5rem;
+  padding: 0 4rem 5rem 4rem;
+}
+
+.card-how-to {
+  width: 350px;
+  height: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.card-how-to-1 {
+  position: relative;
+}
+
+.card-how-to-1::before {
+  content: "";
+  position: absolute;
+  
+  right: -2.5rem;             
+  top: 35%;                 
+  transform: translateY(-50%);
+  
+  width: 50px;
+  height: 100%;            
+  
+  background-image: url('Assets/Images/Grafik/pil.png'); 
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.card-how-to-2 {
+  position: relative;
+}
+
+.card-how-to-2::before {
+  content: "";
+  position: absolute;
+  
+  right: -2.5rem;             
+  top: 35%;                 
+  transform: translateY(-50%);
+  
+  width: 50px;
+  height: 100%;            
+  
+  background-image: url('Assets/Images/Grafik/pil.png'); 
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.card-how-to-4 {
+  position: relative;
+  }
+
+.card-how-to-4::before {
+  content: "";
+  position: absolute;
+  
+  right: -2.5rem;             
+  top: 35%;                 
+  transform: translateY(-50%);
+  
+  width: 50px;
+  height: 100%;            
+  
+  background-image: url('Assets/Images/Grafik/pil.png'); 
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.card-how-to-5 {
+  position: relative;
+}
+
+.card-how-to-5::before {
+  content: "";
+  position: absolute;
+  
+  right: -2.5rem;             
+  top: 35%;                 
+  transform: translateY(-50%);
+  
+  width: 50px;
+  height: 100%;            
+  
+  background-image: url('Assets/Images/Grafik/pil.png'); 
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.headingbox-how-to {
+  display: flex;
+  justify-content: center;
+  padding-top: 5rem;
+  padding-bottom: 2rem;
+  width: 100%;
+}
+
+.heading-how-to {
+  font-family: 'Montserrat', sans-serif;
+  letter-spacing: 5%;
+  text-transform: uppercase;
+  font-weight: 400;
+  color: var(--main-color-3);
+}
+
+.heading-card-how-to {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 28px;
+  font-weight: 400;
+}
+
+.textbox-how-to {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-top: auto;
+}
+
+.imgbox-how-to {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  margin-top: auto;
+}
+
+.img-4-how-to {
+  height: 70%;
+}
+
+.textbox-how-to-4 {
+  padding-bottom: 2.6rem;
+}
+
+.textbox-how-to-6 {
+  padding-bottom: 1.3rem;
+}
+
+.imgbox-how-to {
+  display: flex;
+  justify-content: center;
+}
+
+/* ==========================
+   FOOTER VARIANT 1 – TEXT & FLEX
+========================== */
+
+.site-footer {
+  background-color: var(--main-color-beige);
+  width: 100%;
+}
+
+.site-footer-om-oss {
+  padding-top: 3rem;
+}
+
+.gdpr-list, .contact-list {
+    list-style: none;
+    /* line-height: 1.5rem; Om den inte sätts i bodyn */
+}
+
+.footer-text, a {
+color: var(--main-color-3); 
+text-decoration: none;
+font-family: 'lora', sans-serif;
+
+:hover {
+  font-weight: 600;
+}
+}
+
+.footer-text-copy {
+    color: var(--main-color-3);
+    line-height: 1.4;
+}
+
+
+.columns-flexbox {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  width: 100%;
+  padding: 2rem 3rem 1rem 3rem;
+  gap: 3rem;
+  max-width: 1200px;
+  /* height: 200px; */
+  
+}
+
+.contact-info {
+    margin-top: 2rem;
+}
+
+
+.contact-info, .footer-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 20px;
+  color: var(--main-color-3);
+  padding-bottom: 1rem;
+  margin-top: auto;
+
+}
+
+.logobox-footer {
+  padding: 2rem 0 0 3rem;
+  width: 100%;
+  height: 100px;
+  
+}
+
+.footer-logo-img {
+  width: 200px;
+  height: 70px;
+}
+
+/* ==========================
+   COPYRIGHT BOX
+========================== */
+.footer-copyright-box {
+  margin-top: 2rem;
+  padding: 0 2rem 2rem 0;
+  background-color: ; /* fyll i bakgrundsfärg */
+  text-align: center;
+}
+
+
+/* ==========================
+   RESPONSIV
+========================== */
+@media screen and (max-width: 768px) {
+  /* Stapla spalter vertikalt och minska luft */
+  .columns-flexbox {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;      
+    padding: 2rem; 
+    margin: 0;
+  }
+
+  .logobox-footer {
+  padding: 2rem 0 0 1.2rem;
+  
+}
+
+
+}
+
+/* ABOUT US  */
+
+.container-about-us {
+  display: flex;
+  flex-direction: column;
+}
+
+.row-about-us {
+  display: flex;
+}
+
+.box-about-us {
+  padding: 2rem;
+}
+
+.box-about-us-0 {
+  flex: 0 0 360px;
+  background-image: url(Assets/Images/Grafik/kvadrat-bocker.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover; /* 👈 DETTA är nyckeln */
+}
+
+.box-about-us-1 {
+height: 360px;
+background-color: var(--main-color-2);
+display: flex;
+justify-content: center;
+align-items: center;
+width: 100%;
+
+  .about-us-text {
+  color: var(--main-color-beige);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 28px;
+  text-align: center;
+  }
+}
+
+.box-about-us-2 {
+background-image: url(Assets/Images/IMG_5973.jpg);
+flex: 0 0 360px;
+
+}
+
+.box-about-us-3 {
+background-image: url(Assets/Images/IMG_6194.jpg);
+background-position: center;
+background-size: 100%;
+background-repeat: no-repeat;
+flex: 0 0 360px;
+
+}
+
+.box-about-us-3B {
+  flex: 0 0 360px;
+  background-image: url(Assets/Images/Grafik/doppgaffel.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover; /* 👈 DETTA är nyckeln */
+}
+
+.box-about-us-4 {
+height: 360px;
+background-color: var(--main-color-1);
+display: flex;
+justify-content: center;
+align-items: center;
+width: 100%;
+object-fit: cover;
+
+
+  .about-us-text {
+  color: var(--main-color-3);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 28px;
+  text-align: center;
+  }
+}
+
+
+.box-about-us-5 {
+  flex: 0 0 360px;
+  background-image: url(Assets/Images/Grafik/ritar-form.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover; /* 👈 DETTA är nyckeln */
+}
+
+.box-about-us-6 {
+height: 360px;
+background-color: var(--main-color-3);
+display: flex;
+justify-content: center;
+align-items: center;
+
+  .about-us-text {
+  color: var(--main-color-beige);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 28px;
+  text-align: center;
+  }
+}
+
+
+
+.button {
+  padding: 0.8rem 2rem;
+  font-size: 14px;
+  display: inline-block;
+  border-radius: 25px;
+  cursor: pointer;
+  text-transform: uppercase;
+  font-family: 'Montserrat', 'sans-serif';
+}
+
+.brown-button {
+  background-color: var(--main-color-3);
+  color: var(--main-color-beige);
+}
+
+.pink-button {
+  background-color: var(--main-color-1);
+  color: var(--main-color-3);
+}
+
+.beige-button {
+  background-color: var(--main-color-beigedark);
+  color: var(--main-color-3);
+  font-weight: 500;
+}
+
+.white-button {
+  background-color: #fff;
+  color: var(--main-color-3);
+  font-weight: 500;
+  border: 0.5px solid var(--main-color-3);
+}
+
+.text-box-about-us {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 2.5rem;
+  width: 100%;
+}
+
+.about-us-linkbox {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+
+/* KONTAKTFORMULÄR */
+
+
+.contact-section {
+  background-color: var(--main-color-beige);
+  display: flex;
+  flex: 1;
+  justify-content: center;
+  width: 100%;
+  min-width: 400px;
+  height: 660px;
+  padding-left: 2rem;
+}
+
+.contact-form {
+  width: 100%;
+  background-color: #fff;
+  padding: 3rem;
+  display: flex;
+  /* flex: 1; */
+  flex-direction: column;
+  gap: 1.5rem;
+  /* box-shadow: 0 4px 12px rgba(0,0,0,0.05); */
+}
+
+.contact-heading {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 28px;
+  color: var(--main-color-3);
+  text-align: center;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  margin-bottom: 0.3rem;
+  color: var(--main-color-3);
+}
+
+input,
+textarea {
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  font-family: 'Lora', sans-serif;
+  font-size: 14px;
+  transition: border 0.3s;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border: 1px solid var(--main-color-1);
+}
+
+.contact-btn {
+  margin-top: 1rem;
+  padding: 1rem;
+  border: none;
+  background-color: var(--main-color-1);
+  color: var(--main-color-3);
+  font-weight: 500;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  border-radius: 25px;
+}
+
+.contact-btn:hover {
+  background-color: var(--main-color-1);
+}
+
+.contact-flexbox {
+  display: flex;
+  align-items: stretch;
+  padding-bottom: 3rem;
+  background-color: var(--main-color-beige);
+}
+
+.grid-container-2 {
+  display: grid;
+  grid-template-columns: repeat(4, 220px);
+  grid-template-rows: repeat(3, 220px);
+  justify-content: center; /* centrerar griden */
+  background-color: var(--main-color-beige);
+}
+
+.item-contact-1 {
+  height: 220px;
+  width: 220px;
+  background-position: center;
+  background-size: cover;
+  background-image: url(Assets/Images/Grafik/kloss-a.png);
+  }
+
+.item-contact-2 {
+  height: 220px;
+  width: 220px;
+  background-color: var(--main-color-3);
+  background-size: cover;
+  background-position: center;
+}
+
+.item-contact-3 {
+  height: 220px;
+  width: 220px;
+  background-image: url(Assets/Images/Grafik/triangel-gron.png);
+  background-size: cover;
+  background-position: center;
+}
+.item-contact-4 {
+  height: 220px;
+  width: 220px;
+  background-color: var(--main-color-beige);
+  background-size: cover;
+  background-position: center;
+}
+.item-contact-5 {
+  height: 220px;
+  width: 220px;
+  background-color: var(--main-color-beige);
+  background-size: cover;
+  background-position: center;
+}
+.item-contact-6 {
+  height: 220px;
+  width: 220px;
+  background-image: url(Assets/Images/Grafik/kvadrat-broar.png);
+  background-size: cover;
+  background-position: center;
+}
+.item-contact-7 {
+  height: 220px;
+  width: 220px;
+  background-image: url(Assets/Images/Grafik/mur-kloss.png);
+  background-size: cover;
+  background-position: center;
+  
+}
+.item-contact-8 {
+  height: 220px;
+  width: 220px;
+  background-color: var(--main-color-1);
+  background-size: cover;
+  background-position: center;
+}
+.item-contact-9 {
+  height: 220px;
+  width: 220px;
+  background-color: var();
+  background-size: cover;
+  background-position: center;
+}
+.item-contact-10 {
+  height: 220px;
+  width: 220px;
+  background-color: var(--main-color-beige);
+  background-size: cover;
+  background-position: center;
+}
+.item-contact-11 {
+  height: 220px;
+  width: 220px;
+  background-color: var(--main-color-2);
+  background-size: cover;
+  background-position: center;
+}
+.item-contact-12 {
+  height: 220px;
+  width: 220px;
+  background-color: var(--main-color-beige);
+  background-size: cover;
+  background-position: center;
+}
+
+/* PORTFOLIO */
+
+
+.portfolio-flexbox {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+}
+
+.portfolio-row {
+  display: flex;
+}
+
+.portfolio-item-1,
+.portfolio-item-2,
+.portfolio-item-3,
+.portfolio-item-4,
+.portfolio-item-5,
+.portfolio-item-6,
+.portfolio-item-7,
+.portfolio-item-8,
+.portfolio-item-9,
+.portfolio-item-10 {
+  height: 360px;
+}
+
+.portfolio-item-1 {
+  flex: 1 1 360px;
+  background-image: url(Assets/Images/chokladskolan-phone.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.portfolio-item-1::before {
+  position: absolute;
+  content: "";
+  background-image: url(Assets/Images/Grafik/arrow-green.png);
+  top: 15px;
+  right: 15px;
+  width: 30px;
+  height: 30px;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+/* Overlay */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.3s ease;
+  padding: 4rem;
+  gap: 1rem;
+
+  opacity: 0;
+  transition: opacity 0.3s ease;
+
+}
+
+.overlay-green {
+  background: var(--main-color-2);
+  color: var(--main-color-beige);
+}
+
+.overlay-pink {
+  background: var(--main-color-1);
+  color: var(--main-color-3);
+}
+.overlay-brown {
+  background: var(--main-color-3);
+  color: var(--main-color-beige);
+}
+
+.portfolio-item-1:hover .overlay,
+.portfolio-item-2:hover .overlay,
+.portfolio-item-6:hover .overlay,
+.portfolio-item-7:hover .overlay {
+  opacity: 1;
+}
+
+.overlay-heading {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 18px;
+  text-transform: uppercase;
+  letter-spacing: 5%;
+  font-weight: 400;
+}
+
+
+
+.portfolio-item-2 {
+  flex: 1 1 360px;
+  background-image: url(Assets/Images/mockup-exo.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  position: relative;  
+}
+
+.portfolio-item-2::before {
+  position: absolute;
+  content: "";
+  background-image: url(Assets/Images/Grafik/arrow-brown.png);
+  top: 15px;
+  right: 15px;
+  width: 30px;
+  height: 30px;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+
+
+.portfolio-item-3 {
+  flex: 1 1 360px;
+  background-color: var(--main-color-1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem;
+}
+
+.portfolio-item-4 {
+  flex: 1 1 360px;
+  background-image: url(Assets/Images/Grafik/kloss-a.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.portfolio-item-5 {
+  flex: 1 1 360px;
+  background-color: var(--main-color-3);
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem;
+
+  .citat-text, .citat-writer {
+    color: var(--main-color-beige);
+  }
+}
+.portfolio-item-6 {
+  flex: 1 1 360px;
+  background-image: url(Assets/Images/chance2-screen.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  position: relative;
+}
+
+.portfolio-item-6::before {
+  position: absolute;
+  content: "";
+  background-image: url(Assets/Images/Grafik/arrow-beige.png);
+  top: 15px;
+  right: 15px;
+  width: 30px;
+  height: 30px;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+
+.portfolio-item-7 {
+  flex: 1 1 360px;
+  background-image: url(Assets/Images/Skärmavbild\ 2026-04-08\ kl.\ 16.45.49.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 70%;
+  position: relative;
+}
+
+.portfolio-item-7::before {
+  position: absolute;
+  content: "";
+  background-image: url(Assets/Images/Grafik/arrow-brown.png);
+  top: 15px;
+  right: 15px;
+  width: 30px;
+  height: 30px;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+
+
+.portfolio-item-8 {
+  flex: 1 1 360px;
+  background-color: var(--main-color-2);
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 5rem;
+
+  .citat-text, .citat-writer {
+    color: var(--main-color-beige);
+  }
+
+}
+
+.ingress-portfolio-2 {
+    margin-top: 120px;
+    background-color: var(--main-color-beige);
+    height: 470px;
+    max-width: 3000px;    
+}
+
+.citat-text {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  font-style: italic;
+  color: var(--main-color-3);
+  padding-bottom: 12px;
+}
+
+.citat-writer {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 12px;
+  color: var(--main-color-3);
+}
+
+/* RESPONSIVA MENYER */
+
+
+/* ==========================
+   MEDIA SCREEN MAX-WIDTH 1360px
+========================== */
+
+@media screen and (max-width: 1360px)  {
+
+  .grid-container-1 {
+  display: grid;
+  grid-template-columns: repeat(2, 360px);
+  grid-template-rows: repeat(3, 360px);
+  justify-content: center; /* centrerar griden */
+  background-color: var(--main-color-beige);
+  }
+
+  .item-1 {
+  height: 360px;
+  width: 360px;
+  background-color: var(--main-color-1);
+  background-size: cover;
+  background-position: center;    
+  }
+
+  .item-2 {
+  height: 360px;
+  width: 360px;
+  background-image: url("Assets/Images/Grafik/triangel-gron.png");
+  background-size: cover;
+  background-position: center;   
+  }
+
+  .item-3 {
+  height: 360px;
+  width: 360px;
+  background-color: var(--main-color-beigedark);
+  background-size: cover;
+  background-position: center;   
+  }
+  .item-4 {
+  height: 360px;
+  width: 360px;
+  background-image: url("Assets/Images/Grafik/kavdrat-u.png");
+  background-size: cover;
+  background-position: center;   
+  }
+  .item-5 {
+  height: 360px;
+  width: 360px;
+  background-image: url("Assets/Images/Grafik/kvadrat-broar.png");
+  background-size: cover;
+  background-position: center;   
+}
+.item-6 {
+  height: 360px;
+  width: 360px;
+  background-image: url("Assets/Images/Grafik/kvadrat-cirkel.png");
+  background-size: cover;
+  background-position: center;   
+  }
+
+  .item-7, .item-8, .item-9, .item-10, .item-11, .item-12 {
+  display: none;
+  }
+
+}
+
+  @media screen and (max-width: 1360px) {
+
+  .headingbox-how-to {
+  display: flex;
+  justify-content: center;
+  margin-top: 5rem;
+  margin-bottom: 0;
+  width: 100%;
+  padding: 0 2rem;
+}
+
+.textbox-how-to {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  margin-top: auto;
+}
+
+  .img-how-to {
+   max-width: 70%; 
+   max-height: 70%;
+  }
+
+  .img-4-how-to {
+  max-width: 60%; 
+  max-height: 60%;
+  }
+
+  .heading-card-how-to {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+
+  }
+
+  .card-how-to {
+  min-width: 300px;
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+
+  }
+
+  .flexbox-how-to {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 3rem;
+  padding: 0 2rem 4rem 2rem;
+  width: 100%;
+  }
+
+  .p-how-to {
+  max-width: 300px;
+  }
+    
+}
+
+
+/* ==========================
+   MEDIA SCREEN MAX-WIDTH START
+========================== */
+@media screen and (max-width: 1270px){ 
+  .hero-header {
+    font-size: 72px;
+  }
+
+ .promotion {
+  
+    .promotion-header  {
+    font-size: 50px;
+    }
+  }  
+
+}
+
+@media screen and (max-width: 1024px){ 
+  .hero-header {
+    font-size: 64px;
+    width: 514px
+  }
+
+  .promotion {
+
+    .promotion-header  {
+    font-size: 40px;
+    }
+
+    .promotion-price {
+    font-size: 54px;  
+    }
+
+  }
+
+  .offer-color-box {
+    display: none;
+  }
+
+}
+
+@media screen and (max-width: 635px){ 
+
+  .offer {
+  display: block;
+  width: 100%;
+  }
+
+  .offer {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .offer-img-box-1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+  }
+
+  .offer-textbox-2 {
+  order: 2;  
+  }
+  
+  .offer-img-box-2 {
+  order: 1;
+  width: 100%;
+  }
+
+  .offer-img-box-3 {
+    width: 100%;
+  }
+
+
+  .promotion {
+
+  .promotion-text {
+    padding-bottom: 2rem;
+  }
+
+  .promotion-header  {
+  font-size: 30px;
+    }
+
+     .promotion-price {
+      font-size: 40px;  
+      }
+
+  }
+
+  .promotion-buttons {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 1.3rem;
+    
+    .button {
+    display: flex;
+    justify-content: center;
+    }
+
+  }
+
+}  
+
+@media screen and (max-width: 580px){ 
+  .hero {
+   height: 70vh; 
+  }
+  
+  .hero-header {
+    font-size: 48px;
+    width: 350px;
+  }
+  
+  .promotion {
+  padding: 2.5rem 1.5rem 4rem 1.5rem; 
+    
+    .promotion-header  {
+    font-size: 30px;
+    text-align: center;
+    }
+
+  }
+
+}
+
+@media screen and (max-width: 400px){ 
+  .hero-header {
+    font-size: 40px;
+    width: 350px;
+  }
+
+  .promotion {
+  padding: 2.5rem 1.5rem;  
+
+   .promotion-text {
+    padding-bottom: 0;
+  }
+
+  }
+
+}
+
+
+
+
+/* ==========================
+   MEDIA SCREEN MAX-WIDTH CONTACT
+========================== */
+
+@media screen and (max-width: 1300px){
+
+  .item-contact-8, .item-contact-8, .item-contact-12 {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 1075px){ 
+
+  .item-contact-3, .item-contact-7, .item-contact-11 {
+    display: none; 
+  }
+  .item-contact-10 {
+    display: block;
+  }
+  
+  .item-contact-10 {
+    display: block;
+  }  
+
+  .item-contact-1 {
+    background-image: url(Assets/Images/Grafik/triangel-gron.png);
+  }
+
+}
+
+@media screen and (max-width: 850px){ 
+  .grid-container-2 {
+    display: none;
+  }
+
+  .contact-section {
+    display: block;
+    padding-left: 0;
+  }
+}
+
+@media screen and (max-width: 390px){ 
+
+.contact-form {
+  width: 100%;
+  background-color: #fff;
+  padding: 1rem;
+  display: flex;
+  /* flex: 1; */
+  flex-direction: column;
+  gap: 1.5rem;
+  /* box-shadow: 0 4px 12px rgba(0,0,0,0.05); */
+}
+
+.contact-heading {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 22px;
+  color: var(--main-color-3);
+  text-align: center;
+}
+
+.contact-section {
+  min-width: 300px;  
+}
+
+}
+
+
+/* ==========================
+   MEDIA SCREEN MAX-WIDTH 1210px
+========================== */
+
+@media screen and (max-width: 1210px) {
+.card-how-to-3 {
+  position: relative;
+  padding-bottom: 2.6rem;
+
+}
+
+.card-how-to-3::after {
+  content: "";
+  position: absolute;
+  
+  right: -2.5rem;             
+  top: 35%;                 
+  transform: translateY(-50%);
+  
+  width: 50px;
+  height: 100%;            
+  
+  background-image: url('Assets/Images/Grafik/pil.png'); 
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+
+  } 
+
+  .card-how-to-2::before {
+  display: none;
+}
+
+.card-how-to-4::before {
+    display: none;
+
+}
+
+  .ingress-textbox-l {
+  max-width: 300px;
+  z-index: 100;
+  }
+
+}
+
+
+/* ==========================
+   MEDIA SCREEN MAX-WIDTH 1024px
+========================== */
+
+@media screen and (max-width: 1024px) {
+  .site-nav-left, .site-nav-right {
+    display: none;
+  }
+
+  #hamburger-btn-centered {
+    display: flex;
+    margin-left: auto;
+    margin-top: 5px;
+  }
+
+  .site-logo {
+  position: absolute;
+  left: 50%;
+  top: 50px;
+  transform: translateX(-50%);
+  height: 60px; 
+  
+    }
+}
+
+@media screen and (max-width: 1470px) {
+
+ .bird {
+    display: none;
+  }
+
+}
+
+@media screen and (max-width: 1430px) {
+
+  
+  .container {
+    display: grid;
+    grid-template-columns: 480px 480px;
+    grid-template-rows: 605px 605px;
+    background-color: var(--main-color-beige);
+    gap: 0; 
+  }
+
+ .card-one {
+  grid-column: 1 / 2;
+  grid-row: 2 / 3;
+}
+
+.card-two {
+  grid-column: 2 / 3;
+  grid-row: 2 / 3;
+  position: relative;
+
+}
+
+.card-two::before {
+    z-index: 50;
+    left: -86px;
+    position: absolute;
+}
+
+
+.card-four {
+  grid-column: 1 / 2;
+  grid-row: 1 / 2;
+  border: 0;
+
+  }
+} 
+
+@media screen and (max-width: 1024px) {
+    .site-header__inner {
+    display: flex;
+    padding: 3rem 1.5rem
+    }
+}
+
+/* MEDIA SCREEN 1140px */
+
+@media screen and (max-width: 1140px) {
+
+.inner-ingress-hemsida {
+    padding: 7rem 2rem 4rem 2rem;
+    gap: 14rem;
+}
+
+  .page-heading-box {
+    max-width: 250px;
+}
+
+.page-heading {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: bold;
+    font-size: 64px;
+    color: var(--main-color-3);
+    overflow-wrap: break-word;
+    position: relative;
+    padding-left: 2rem;
+}
+
+.page-heading::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  
+  width: 11px;              /* tjocklek */
+  height: 10rem;            /* längd */
+  background-color: var(--main-color-1); /* färg */
+}
+
+.ingress-heading {
+    font-family: 'Montserrat',sans-serif;
+    font-size: 24px;
+    color: var(--main-color-3);
+    font-weight: 450;
+    
+}
+
+.ingress-textbox, .ingress-textbox-logotype {
+    text-align: right;
+    max-width: 400px;
+    padding: 1rem 0 0 0;
+}
+
+}
+
+/* ==========================
+   MEDIA SCREEN MAX-WIDTH 1095px
+========================== */
+
+@media screen and (max-width: 1095px) {
+  .box-about-us-2, .box-about-us-3 {
+    display: none;
+  }
+  .box-about-us-3B {
+    order: 2;
+  }
+  .box-about-us-4 {
+    order: 1;
+  }
+
+} 
+
+/* ==========================
+   MEDIA SCREEN MAX-WIDTH 960px
+========================== */
+
+@media screen and (max-width: 960px) {
+
+  .ingress-hemsida {
+  height: 550px;
+}  
+
+  .inner-ingress-hemsida {
+    padding: 7rem 2rem 4rem 2rem;
+    gap: 5rem;
+}
+
+.inner-ingress-logotype {
+  gap: 8rem;
+}
+
+.ingress-textbox-logotype {
+  max-width: 500px;
+}
+
+.ingress-texbox-logotype {
+  max-width: 500px;
+}
+  
+  .container {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--main-color-beige);
+    gap: 0; 
+    align-items: center;
+  }
+
+  .card { 
+    display: flex;
+    flex-direction: column;
+    width: 360px;
+    height: 475px;
+    padding: 3.75rem 1rem 1.5rem 2.5rem;
+}
+
+  .card-one {
+  order: 3; 
+  height: 440px; 
+  }
+
+  .card-two {
+  order: 2;
+  }
+
+  .card-three {
+  order: 1;  
+  }
+
+   .card-three::before {
+    content: "";
+    position: absolute;
+
+    top: 20px;
+    left: -33px;
+
+    height: 250px;
+    width: 423px;
+    transform: translateY(-100%); /* flyttar den exakt ovanför */
+
+    background: url("Assets/Images/Grafik/tak-brunt.png") no-repeat center/cover;
+    z-index: 5;
+    }
+
+     .card-two::before {
+    content: "";
+    position: absolute;
+
+    top: 25px;
+    left: -65px;
+    width: 100%;
+
+    height: 131px;
+    width: 425px;
+    transform: translateY(-100%); /* flyttar den exakt ovanför */
+
+    background: url("Assets/Images/Grafik/tak-gront.png") no-repeat center/cover;
+    z-index: 10;
+    }
+
+  .card-heading, .card-heading-beige {
+  font-size: 32px;
+  padding-bottom: 1.5rem;
+  }
+  
+  .card-info, .card-info-beige {
+  font-size: 21px;
+  align-self: flex-start;
+}
+
+.card-info-pink {
+  padding-top: 2rem;
+}
+
+.card-info-green {
+  padding-top: 2rem;
+}
+
+.card-info-brown {
+  padding-top: 2rem;
+}
+
+ .card-four::before {
+    /* content: "";
+    position: absolute; */
+
+    top: -18px;
+    left: 30px;
+
+    height: 452px;
+    width: 124px;
+    transform: translateY(-100%); /* flyttar den exakt ovanför */
+
+    background: url("Assets/Images/Grafik/torn.png") no-repeat center/cover;
+    z-index: 5;
+    }    
+
+
+ .card-four::after {
+    /* content: "";
+    position: absolute; */
+
+    top: 5px;
+    left: -1px;
+
+    height: 68px;
+    width: 362px;
+    transform: translateY(-100%); /* flyttar den exakt ovanför */
+
+    background: url("Assets/Images/Grafik/mur.png") no-repeat center/cover;
+    z-index: 6;
+    }
+    
+
+}  
+
+/* ==========================
+   MEDIA SCREEN MAX-WIDTH PORTFOLIO
+========================== */
+
+@media screen and (max-width: 960px) {
+  .portfolio-item-4 {
+    display: none;
+  }
+
+  .inner-ingress-portfolio {
+   padding: 5rem 2rem 0 2rem;
+  }
+}
+
+@media screen and (max-width: 740px) {
+  .portfolio-flexbox {
+    display: block  }
+
+
+  .portfolio-row {
+    display: block;
+  }
+
+  .overlay-pink {
+    background-color: var(--main-color-beigedark);
+  }
+
+  .overlay-brown {
+    background-color: var(--main-color-1);
+    color: var(--main-color-3);
+  }
+
+}
+
+@media screen and (max-width: 467px) {
+  .ingress-portfolio-2 {
+    height: 540px;
+  }
+}
+
+
+
+/* ==========================
+   MEDIA SCREEN MAX-WIDTH 812px
+========================== */
+
+@media screen and (max-width: 812px) {
+.flexbox-how-to {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 0 2rem 4rem 2rem;
+  width: 100%;
+}
+
+.card-how-to-1::before {
+  display: none;
+  }
+
+  .card-how-to-3::after {
+  display: none;
+  }
+
+  .card-how-to-5::before {
+  display: none;
+  }
+
+  .textbox-how-to-4 {
+  padding-bottom: 0;
+}
+
+.img-4-how-to {
+  max-width: 60%; 
+  max-height: 60%;
+  padding-bottom: 1.5rem;
+  }
+
+  .img-2-how-to {
+  padding-bottom: 1rem;
+  }
+
+  .img-5-how-to {
+   padding-bottom: 1rem; 
+   padding-top: 1rem;
+  }
+
+}
+
+/* ==========================
+   MEDIA SCREEN MAX-WIDTH 780px
+========================== */
+
+@media screen and (max-width: 780px) {
+.card-how-to {
+  height: 250px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  }
+
+  .card-how-to-3 {
+  padding-bottom: 0;
+}
+
+}
+
+/* ==========================
+   MEDIA SCREEN MAX-WIDTH 730px
+========================== */
+
+@media screen and (max-width: 735px) {
+
+  .inner-ingress-l, .inner-ingress-portfolio {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    padding: 5rem 5rem 0 2rem;
+    justify-content: flex-start;
+
+  }
+
+  .ingress-om-oss {
+    height: 510px;  
+  }
+
+  .row-about-us {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .row-about-us-2 {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: var(--main-color-2);
+  }
+
+  .box-about-us-2, .box-about-us-3B {
+  display: block;
+  max-height: 280px;
+  background-position: center;
+}
+
+  .box-about-us-0, .box-about-us-3, .box-about-us-5 {
+    display: none;
+  }
+
+  .box-about-us-1, .box-about-us-4, .box-about-us-6  {
+
+  .about-us-text {
+    font-size: 22px;
+    font-weight: 450;
+    text-align: center;
+    }
+
+  }
+
+}
+
+
+/* ==========================
+   MEDIA SCREEN MAX-WIDTH 730px
+========================== */
+
+
+@media screen and (max-width: 730px) {
+
+.page-heading-box {
+    max-width: 200px;
+}
+
+.page-heading {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: bold;
+    font-size: 48px;
+    color: var(--main-color-3);
+    overflow-wrap: break-word;
+    position: relative;
+    padding-left: 2rem;
+}
+
+.page-heading::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 8px;              /* tjocklek */
+  height: 7.5rem;            /* längd */
+  background-color: var(--main-color-1); /* färg */
+}
+
+.ingress-s {
+  margin-top: 120px;
+  background-color: var(--main-color-beige);
+  height: 450px;
+  width: 100%;
+  display: block;
+}
+
+.inner-ingress {
+  display: flex;
+  flex-direction: column;
+}
+
+.inner-ingress-l {
+  display: flex;
+  flex-direction: column;
+  padding: 5rem 7rem 2rem 2rem;
+}
+
+.ingress-heading {
+    font-family: 'Montserrat',sans-serif;
+    font-size: 20px;
+    color: var(--main-color-3);
+    font-weight: 450;
+    
+}
+
+.ingress-textbox, .ingress-texbox-logotype {
+    text-align: right;
+    max-width: 500px;
+    padding: 1rem 0 0 0;
+}
+
+.ingress-textbox-l {
+  max-width: 300px;
+  margin-left: auto;
+  z-index: 100;
+  padding-top: 2rem;
+}
+ 
+.card-how-to-4::before {
+  display: none;
+  }
+
+.card-three::before {
+  content: "";
+  position: absolute;
+
+  top: 20px;
+  left: -33px;
+
+  height: 199px;
+  width: 423px;
+  transform: translateY(-100%); /* flyttar den exakt ovanför */
+
+  background: url("Assets/Images/Grafik/tak-brunt-lagre.png") no-repeat center/cover;
+  z-index: 5;
+  }  
+
+}
+
+/* ==========================
+   MEDIA SCREEN MAX-WIDTH 730px
+========================== */
+
+@media screen and (max-width: 730px) {
+
+.ingress-hemsida {
+height: 620px;
+}  
+
+
+.ingress-textbox-l, .ingress-textbox {
+  max-width: 400px;
+  /* margin-left: auto; */
+  z-index: 100;
+  padding-top: 2rem;
+  text-align: left;
+}
+
+.inner-ingress-l {
+  display: flex;
+  flex-direction: column;
+  padding: 5rem 2rem 2rem 2rem;
+}
+
+.inner-ingress-hemsida {
+  display: flex;
+  flex-direction: column;
+  padding: 5rem 2rem 7rem 2rem;
+  gap: 2rem;
+  width: 100%;
+  height: 100%;
+
+  }
+  
+  .inner-ingress-logotype {
+  padding: 5rem 2rem 2rem 2rem;
+  gap: 3rem;
+
+}
+
+}
+
+/* ==========================
+   MEDIA SCREEN MAX-WIDTH 715px
+========================== */
+
+@media screen and (max-width: 715px) {
+
+  .ingress-s {
+  height: 300px;
+  }
+
+  .grid-container-1 { 
+  padding-top: 2rem;  
+  display: grid;
+  grid-template-columns: 360px;
+  grid-template-rows: repeat(3, 360px);
+  justify-content: center; 
+  background-color: var(--main-color-beige);
+
+  }
+
+  .item-2 {
+  height: 360px;
+  width: 360px;
+  background-image: url("Assets/Images/Grafik/triangel-gron-lagre.png");
+  background-size: cover;
+  background-position: center;   
+  }
+
+  .item-4 {
+  height: 360px;
+  width: 360px;
+  background-image: url("Assets/Images/Grafik/kavdrat-u.png");
+  background-size: cover;
+  background-position: center;   
+  }
+
+  .item-5 {
+  height: 360px;
+  width: 360px;
+  background-image: url("Assets/Images/Grafik/kvadrat-broar.png");
+  background-size: cover;
+  background-position: center;    
+  }
+ 
+.item-1, .item-3, .item-6, .item-7, .item-8, .item-9, .item-10, .item-11, .item-12 {
+  display: none;
+    
+  }  
+}
+
+/* ==========================
+   MEDIA SCREEN MAX-WIDTH 600px
+========================== */
+
+@media screen and (max-width: 600px) {
+
+.ingress {
+  height: 910px;
+}  
+
+
+.inner-ingress-logotype {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.ingress-textbox-logotype {
+  text-align: left;
+}
+
+}
+
+
+/* ==========================
+   MEDIA SCREEN MAX-WIDTH 400px
+========================== */
+
+
+@media screen and (max-width: 400px) {
+
+.ingress-hemsida {
+  height: 700px;
+}  
+
+}
+
+/* BIRD START */
+.bird {
+  position: relative;
+  width: 70px;
+  height: 70px;
+  top: 200px;
+  left: 100px;
+  z-index: 20;
+  @keyframes flap-left {
+  0%   { transform: rotate(-15deg); }
+  50%  { transform: rotate(10deg); }
+  100% { transform: rotate(-20deg); }
+}
+
+@keyframes flap-right {
+  0%   { transform: rotate(15deg); }
+  50%  { transform: rotate(-10deg); }
+  100% { transform: rotate(20deg); }
+}
+  animation: fly 10s ease-in-out forwards;
+}
+
+/* Kropp */
+.body-bird {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-image: url("Assets/Images/Grafik/body-bird.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+
+  z-index: 2; /* FIX: inte 999 (skapar problem) */
+}
+
+/* Vingar gemensamt */
+.wing {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+}
+
+/* =========================
+   HÖGER VINGE
+========================= */
+.wing-right {
+  position: absolute;
+
+  background-image: url("Assets/Images/Grafik/wing-r.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+
+  top: -9px;
+  right: 10px;
+
+  /* FÄST VID KROPPSHÖRN (spegel av vänster logik) */
+  transform-origin: 85% 80%;
+
+  /* 20% större */
+  transform: scale(1.2);
+
+  z-index: 1;
+
+  animation: flap-right 0.6s infinite ease-in-out;
+}
+
+/* =========================
+   VÄNSTER VINGE 
+========================= */
+.wing-left {
+  position: absolute;
+
+  background-image: url("Assets/Images/Grafik/wing-l.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+
+  top: 12px;
+  right: 4px;
+
+  /* FÄST VID KROPPSHÖRNEN */
+  transform-origin: 15% 80%;
+
+  z-index: 1;
+
+  animation: flap-left 0.6s infinite ease-in-out;
+}
+/* =========================
+   ANIMATIONER
+========================= */
+
+@keyframes flap-left {
+  0%   { transform: rotate(-15deg); }
+  50%  { transform: rotate(10deg); }
+  100% { transform: rotate(-20deg); }
+}
+
+@keyframes flap-right {
+  0%   { transform: rotate(15deg); }
+  50%  { transform: rotate(-10deg); }
+  100% { transform: rotate(20deg); }
+}
+
+@keyframes fly {
+  0% {
+    transform: scaleX(-1) translateX(1400px) translateY(-800px);
+  }
+
+  100% {
+    transform: scaleX(-1) translateX(-750px) translateY(-1300px);
+  }
+}
+

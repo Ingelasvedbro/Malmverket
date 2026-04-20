@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" defer href="style.css">
+    <script src="menu.js" defer></script>
+
+    <!-- Font Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Racing+Sans+One&display=swap" rel="stylesheet">
+
+
+    <!-- Font Lora -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+
+    <!-- Cinzel -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+ <header class="site-header">
+  <section class="site-header__inner">
+
+    <!-- MENY TILL VÄNSTER -->
+    <nav class="site-nav-left">
+      <ul class="menu">
+        <li class="menu__item menu__item--current">
+          <a href="logotype.html" class="menu__link">Logotype</a>
+        </li>
+        <li class="menu__item">
+          <a href="grafisk-profil.html" class="menu__link">Grafisk profil</a>
+        </li>
+        <li class="menu__item">
+          <a href="hemsida.html" class="menu__link">Hemsida</a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- LOGO I MITTEN -->
+    <a href="index.html" class="site-logo-box">
+      <img class="site-logo" src="Assets/Logotype/logotype-malmverket.svg" alt="Företagslogotyp">
+    </a>
+
+  <!-- MENY TILL HÖGER -->
+    <nav class="site-nav-right">
+      <ul class="menu">
+        <li class="menu__item">
+          <a href="portfolio.html" class="menu__link">Portfolio</a>
+        </li>
+        <li class="menu__item">
+          <a href="om-oss.html" class="menu__link">Om oss</a>
+        </li>
+        <li class="menu__item">
+          <a href="kontakt.html" class="menu__link">Kontakt</a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- HAMBURGER TILL HÖGER -->
+    <div class="header-right">
+      <button id="hamburger-btn-centered" class="hamburger" aria-label="Meny">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+  </section>
+</header> 
+
+<section class="ingress-hemsida">
+    <div class="inner-ingress-hemsida">
+        <div class="page-heading-box">
+        <h2 class="page-heading">Hem-sida</h2>
+        </div>
+        <div class="ingress-textbox">
+            <h4 class="ingress-heading">Hemsidor som jobbar för dig</h4>
+            <p class="ingress-text"> Vi hjälper dig att skapa en modern, snabb och säljande hemsida som ser bra ut på alla enheter. Hemsidan skräddarsys i WordPress med hjälp av HTML, CSS och JavaScript — vilket betyder att du får både flexibilitet och prestanda.</p>
+         
+        </div>
+    </div>
+</section>
+
+<section class="container">
+
+    <div class="card card-one">
+        <h4 class="card-heading">Basic</h4>
+        <ul class="card-text">
+          <p>Detta ingår:</p>
+          <li class="list-item">En sida (startsida)</li>
+          <li class="list-item">Byggd i HTML, CSS & JavaScript</li>
+          <li class="list-item">Responsiv design (mobil, surfplatta & dator)</li>
+          <li class="list-item">Grundläggande SEO</li>
+          <li class="list-item"> Kontaktsektion</li>
+        </ul>
+  
+          <p class="card-text-description">👉 En enkel men professionell hemsida – snabbt och kostnadseffektivt.</p>
+       
+        <h4 class="card-info card-info-pink">Klar på 2 dagar</h4>
+    </div>
+
+    <div class="card card-two">
+        <h4 class="card-heading-beige">
+          Wordpress
+        </h4>
+         <ul class="card-text-beige">
+          <p>Detta ingår:</p>
+          <li class="list-item">3–5 sidor (t.ex. Hem, Om oss, Tjänster, Kontakt)</li>
+          <li class="list-item">Byggd i WordPress</li>
+          <li class="list-item">Enkel att redigera själv (texter & bilder)</li>
+          <li class="list-item">Responsiv design</li>
+          <li class="list-item">Grundläggande SEO</li>
+          <li class="list-item">Installation & genomgång</li>
+        </ul>
+  
+          <p class="card-text-description-beige">👉 Du får full kontroll över din hemsida – utan teknisk kunskap.</p>
+       
+        <h4 class="card-info-beige card-info-green">Klar på 5-7 dagar</h4>
+    </div>
+
+    <div class="card card-three">
+        <h4 class="card-heading-beige">Premium</h4>
+           <ul class="card-text-beige">
+          <p>Detta samt alla delar i Wordpresspaketet ingår:</p>
+          <li class="list-item">3 extra sidor</li>
+          <li class="list-item">Skräddarsydd design</li>
+          <li class="list-item">Sökfunktion</li>
+          <li class="list-item">Kontaktformulär</li>
+        </ul>
+  
+          <p class="card-text-description-beige">👉 En komplett lösning som bygger ditt varumärke och säljer åt dig.</p>
+       
+        <h4 class="card-info-beige card-info-brown">Klar på 8-10 dagar</h4>
+    </div>
+
+</section>
+
+    
+</body>
+</html>
