@@ -176,7 +176,7 @@ body {
   position: relative;
   height: 100dvh;
   width: 100%;
-  background-image: url(Assets/Images/hero.jpg);
+  background-image: url(Assets/Images/hero4.jpg);
   background-size: cover;
   background-position: center;
 }
@@ -186,10 +186,13 @@ body {
   position: absolute;
   inset: 0;
   background: radial-gradient(
-    circle at center,
-    rgba(0,0,0,0.6) 0%,
-    rgba(0,0,0,0.2) 30%,
-    transparent 70%
+    circle at 50% 60%,
+    rgba(0,0,0,0.8) 0%,
+    rgba(0,0,0,0.7) 10%,
+    rgba(0,0,0,0.55) 20%,
+    rgba(0,0,0,0.1) 50%,
+    rgba(0,0,0,0.03) 80%,
+    rgba(0,0,0,0.01) 100%
   );
 }
 
@@ -205,6 +208,12 @@ body {
   display: flex;
   justify-content: center;
   text-align: center;
+}
+
+.hero-flex-box {
+  display: flex;
+  justify-content: center;
+  width: 100%;
 }
 
 .hero-header {
@@ -1122,11 +1131,18 @@ align-items: center;
   font-weight: 500;
 }
 
-.white-button {
-  background-color: #fff;
+.brown-outline-button {
+  background-color: none;
   color: var(--main-color-3);
   font-weight: 500;
   border: 0.5px solid var(--main-color-3);
+}
+
+.beige-outline-button {
+  background-color: none;
+  color: var(--main-color-beige);
+  font-weight: 500;
+  border: 0.5px solid var(--main-color-beige);
 }
 
 .text-box-about-us {
